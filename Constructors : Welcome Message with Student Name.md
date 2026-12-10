@@ -32,6 +32,7 @@ Enter student name: Anu
 This is non-parameterized constructor
 Welcome, Anu
 ```
+
 ## Result
 The program creates a Student object and displays a welcome message with the student's name.
 Successfully Created!
