@@ -36,5 +36,4 @@ Welcome, Anu
 The program creates a Student object and displays a welcome message with the student's name.
 Successfully Created!
 
-```
-## Result
+
